@@ -1,6 +1,6 @@
 cask "jennefer-hub" do
-  version "0.1.44"
-  sha256 "771760230d70b22acff8d6306caf8ba6a928021fdc42a5649bdfefc1226c7981"
+  version "1.0.0"
+  sha256 "591563ea11f87e38d0ebf7c119fedcd98296f586ba4a4c4e8d7e8ee2d5de162c"
 
   url "https://releases.jennefer.dev/apps/hub/stable/#{version}/Jennefer_Hub_#{version}_aarch64.dmg"
   name "Jennefer Hub"
